@@ -1,4 +1,4 @@
 interface:
-  display_name: "论文模型结构图"
-  short_description: "Create polished academic model architecture diagrams."
-  default_prompt: "Use $academic-model-diagrams to create or refine a publication-ready academic model architecture diagram from my paper content, with no text-line overlaps and a clean vector-style layout."
+  display_name: "谷的模型结构图"
+  short_description: "Create and audit polished thesis model, example, and feedback-loop diagrams."
+  default_prompt: "Use $academic-model-diagrams to create or refine a publication-ready thesis figure from my paper content. Preserve the paper semantics, separate architecture diagrams from example illustrations, keep feedback paths explicit, and verify there are no text-line-box overlaps."

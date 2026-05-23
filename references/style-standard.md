@@ -45,6 +45,7 @@ Keep fills light and borders dark. Avoid gradients and decorative shadows for th
 - Keep a visible gap between arrowheads and box borders.
 - Do not let arrow shafts touch or cross text. If a label describes an arrow, place it beside the arrow, not on the shaft.
 - Use straight arrows by default. Use orthogonal routing only for feedback, bus lines, or crossing avoidance.
+- Do not turn a feedback loop into a normal rightward pipeline unless the paper semantics really are a forward step. If feedback updates the next history window, use a reserved bottom or outside return lane.
 
 ## Technical Symbols
 
@@ -52,6 +53,7 @@ Keep fills light and borders dark. Avoid gradients and decorative shadows for th
 - Show matrix grids for adjacency matrices or attention maps.
 - Show formulas only when they identify a variable used in the text: `H_t`, `Q_c(t,u)`, `G=(K,E)`, `h_share`, losses, prediction heads.
 - Do not overload a single box with more than 1 title plus 2 short lines.
+- Place recurrent state labels on the arrow segment carrying that state. For example, `h_t` belongs after the `t` update unit, before the `t+1` unit.
 
 ## Model Structure vs Example Illustration
 
@@ -84,6 +86,7 @@ Before delivery, inspect these zones at high zoom:
 8. Long Chinese labels inside narrow boxes.
 9. Example-figure tables: header text, cell text, row highlights, and legends must not touch grid lines.
 10. Example-figure progress bars and score bars: numeric labels must stay inside a safe lane and never cross a container border.
+11. Feedback loops: start point, bottom/outside lane, label, and arrowhead must all be clear without reading the surrounding paragraph.
 
 If any text touches or nearly touches a line, move the text or reroute the line. Do not accept "almost fine" for thesis figures.
 
