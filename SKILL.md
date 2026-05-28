@@ -69,6 +69,7 @@ Use this skill to turn paper content into clean academic diagrams: model archite
 
 Load only the reference relevant to the current task:
 
+- **CRITICAL — read FIRST for thesis figures:** `references/user-hard-rules.md` — straight-line direct connections / no legend block / no in-figure title / text must fit / self-check 0/0/0
 - For dense architecture/framework figures, read `references/model-structure-mode.md`.
 - For concrete examples such as candidate ranking or state update examples, read `references/example-illustration-mode.md`.
 - For recurrent state labels, feedback loops, and return paths, read `references/state-feedback-loops.md`.
